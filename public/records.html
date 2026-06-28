@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="records-container">
+
+    <h1>📖 Book Records</h1>
+
+    <div class="filter-section">
+        <h3>🔍 Filter Books</h3>
+        <div class="filter-controls">
+            <div class="filter-group">
+                <label for="filterTitle">Filter by Title:</label>
+                <input type="text" id="filterTitle" placeholder="Search book title...">
+            </div>
+            <div class="filter-group">
+                <label for="filterAuthor">Filter by Author:</label>
+                <select id="filterAuthor">
+                    <option value="">All Authors</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="filterStatus">Filter by Status:</label>
+                <select id="filterStatus">
+                    <option value="">All Status</option>
+                    <option value="Available">Available</option>
+                    <option value="Borrowed">Borrowed</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="sortBy">Sort By:</label>
+                <select id="sortBy">
+                    <option value="title-asc">Title (A-Z)</option>
+                    <option value="title-desc">Title (Z-A)</option>
+                    <option value="author-asc">Author (A-Z)</option>
+                    <option value="date-newest">Date (Newest)</option>
+                    <option value="date-oldest">Date (Oldest)</option>
+                </select>
+            </div>
+            <button id="resetFilters" class="reset-btn">↻ Reset Filters</button>
+        </div>
+    </div>
+
+    <div id="bookList"></div>
+
+    <a href="index.html" class="back-btn">
+        ⬅ Back Home
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

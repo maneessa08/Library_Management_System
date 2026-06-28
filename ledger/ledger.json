@@ -1,0 +1,44 @@
+[
+  {
+    "bookID": "WE2345P4",
+    "title": "I LOST IN YOU",
+    "author": "ARCHER",
+    "status": "Available",
+    "transactions": [],
+    "createdAt": "17/05/2026, 5:57:14 pm"
+  },
+  {
+    "bookID": "B004",
+    "title": "King Of Wrath",
+    "author": "Ana Huang",
+    "status": "Available",
+    "transactions": [],
+    "createdAt": "17/05/2026, 11:46:42 pm"
+  },
+  {
+    "bookID": "B001",
+    "title": "Play Along",
+    "author": "Ana Huang",
+    "status": "Available",
+    "transactions": [],
+    "createdAt": "25/05/2026, 12:07:51 am"
+  },
+  {
+    "bookID": "B002",
+    "title": "Caught Up",
+    "author": "Liz Tomforde",
+    "status": "Available",
+    "transactions": [
+      {
+        "action": "Borrowed",
+        "borrowerName": "MANEESSA",
+        "timestamp": "28/06/2026, 2:49:43 pm"
+      },
+      {
+        "action": "Returned",
+        "timestamp": "28/06/2026, 2:49:55 pm"
+      }
+    ],
+    "createdAt": "28/06/2026, 2:49:28 pm"
+  }
+]
